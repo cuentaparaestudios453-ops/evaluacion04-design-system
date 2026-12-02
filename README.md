@@ -27,13 +27,18 @@ Inventario visual, auditoría de contraste, paleta accesible y variables de dise
 
 Las capturas se encuentran en `img/p1/`.
 
-## Pregunta 2 — Tipografía y Button
+## Pregunta 2 — Tipografía, espaciado y Button
 
-Pendiente de desarrollo.
+- Escala modular y mapeo tipográfico.
+- Text Styles, Spacing y Radius.
+- Diagnóstico del botón heredado.
+- Component set Button y sus 12 variantes.
+- Prueba Fixed vs Hug contents.
+- Verificación de IA y documentación oficial.
 
 ### Evidencias
-
-Las capturas se encontrarán en `img/p2/`.
+![Button antes](img/p2/P2_05_Button_Antes.png)
+![Button después](img/p2/P2_05_Button_Despues.png)
 
 ## Pregunta 3 — Input, Card y pantalla
 
