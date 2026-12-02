@@ -1,203 +1,259 @@
 # DS-SaludTec
 
-Sistema de diseño para la aplicación de reserva de citas de la clínica SaludTec. Desarrollado en Figma mediante variables, estilos y componentes reutilizables, considerando criterios de consistencia visual y accesibilidad.
+Sistema de diseño para una plataforma de reserva de citas médicas. El proyecto organiza los fundamentos visuales, tokens, componentes reutilizables y una pantalla de prueba para mantener una interfaz consistente y accesible.
 
-## Archivo de Figma
+## Enlaces
 
-[Ver sistema de diseño DS-SaludTec](https://www.figma.com/design/VEj7OBPEs3Dk2j38kLEXir/DS-Calderon-Eval04?node-id=1-3&t=uCNSLpDngx4FXk4T-1)
+- **Archivo de Figma:** [DS-Calderon-Eval04](https://www.figma.com/design/VEj7OBPEs3Dk2j38kLEXir/DS-Calderon-Eval04?node-id=1-3)
+- **Repositorio:** [evaluacion04-design-system](https://github.com/cuentaparaestudios453-ops/evaluacion04-design-system)
+- **Especificación DTCG 2025.10:** [Design Tokens Format Module](https://www.designtokens.org/TR/2025.10/format/)
 
-## Repositorio
-
-[GitHub — evaluacion04-design-system](https://github.com/cuentaparaestudios453-ops/evaluacion04-design-system)
-
-## Tecnologías y criterios
-
-![Figma](https://img.shields.io/badge/Figma-Design%20System-purple?logo=figma&logoColor=white)
-![WCAG](https://img.shields.io/badge/WCAG-2.2%20AA-blue)
-![DTCG](https://img.shields.io/badge/DTCG-2025.10-orange)
-![Estado](https://img.shields.io/badge/Estado-Completado-success)
-
-- Figma: diseño de interfaces, componentes y variables.
-- Design Tokens Format Module 2025.10: organización y exportación de tokens.
-- GitHub: control de versiones y documentación.
-- WCAG: criterios de accesibilidad para la interfaz.
+![Figma](https://img.shields.io/badge/Figma-Design%20System-F24E1E?logo=figma&logoColor=white)
+![DTCG](https://img.shields.io/badge/DTCG-2025.10-blue)
+![Estado](https://img.shields.io/badge/Estado-En%20desarrollo-yellow)
 
 ## Tabla de contenidos
 
-- [Pregunta 1 — Fundamentos](#pregunta-1--fundamentos)
-- [Pregunta 2 — Tipografía y Button](#pregunta-2--tipografía-y-button)
-- [Pregunta 3 — Input, Card y pantalla](#pregunta-3--input-card-y-pantalla)
-- [Pregunta 4 — Documentación y tokens](#pregunta-4--documentación-y-tokens)
-- [Jerarquía del sistema](#jerarquía-del-sistema)
-- [Bitácora de IA](#bitácora-de-ia)
-- [Checklist de verificación](#checklist-de-verificación)
+- [Pregunta 1: Fundamentos y accesibilidad](#pregunta-1-fundamentos-y-accesibilidad)
+- [Pregunta 2: Componentes y variantes](#pregunta-2-componentes-y-variantes)
+- [Pregunta 3: Input, Card y pantalla de prueba](#pregunta-3-input-card-y-pantalla-de-prueba)
+- [Pregunta 4: Documentación, tokens y bitácora de IA](#pregunta-4-documentación-tokens-y-bitácora-de-ia)
 - [Conclusión](#conclusión)
 
 ---
 
-## Pregunta 1 — Fundamentos
+## Pregunta 1: Fundamentos y accesibilidad
 
-Se realizó un inventario visual de los elementos de la interfaz y una auditoría de contraste para identificar oportunidades de mejora en la paleta de colores.
+En esta parte se definieron los fundamentos del sistema de diseño: paleta de colores, variables primitivas y semánticas, organización de tokens y revisión de contraste. También se realizaron pruebas de escalabilidad para comprobar cómo afectan los cambios de color a los elementos de la interfaz.
 
-Se organizaron los colores en primitivos y tokens semánticos, diferenciando los valores base de su función dentro del sistema.
+### 1.1. Revisión de contraste
 
-### Evidencias
+Se revisaron combinaciones de colores utilizadas en elementos de la interfaz, como botones, enlaces, títulos, bordes y estados. Las capturas muestran las comprobaciones realizadas.
 
-Las capturas de esta pregunta se encuentran en la carpeta [`img/p1/`](img/p1/).
+**Evidencias de contraste**
+
+![Contraste: reservar](img/p1/contraste-01-reservar.PNG)
+
+![Contraste: confirmar](img/p1/contraste-02-confirmar.PNG)
+
+![Contraste: cancelar](img/p1/contraste-03-cancelar.PNG)
+
+![Contraste: disponible](img/p1/contraste-04-disponible.PNG)
+
+![Contraste: ayuda](img/p1/contraste-05-ayuda.PNG)
+
+![Contraste: enlace](img/p1/contraste-06-enlace.PNG)
+
+![Contraste: títulos](img/p1/contraste-07-titulos.PNG)
+
+![Contraste: bordes](img/p1/contraste-08-bordes.PNG)
+
+### 1.2. Paleta y revisión con IA
+
+Se evaluaron propuestas de color y se revisaron antes de incorporarlas al sistema. Las decisiones finales se contrastaron con las pruebas de accesibilidad.
+
+![Propuesta de paleta 1](img/p1/p1-ia-paleta-01.PNG)
+
+![Propuesta de paleta 2](img/p1/p1-ia-paleta-02.PNG)
+
+![Propuesta de paleta 3](img/p1/p1-ia-paleta-03.PNG)
+
+![Propuesta de paleta 4](img/p1/p1-ia-paleta-04.PNG)
+
+![Propuesta de paleta 5](img/p1/p1-ia-paleta-05.PNG)
+
+![Propuesta de paleta 6](img/p1/p1-ia-paleta-06.PNG)
+
+![Propuesta de paleta 7](img/p1/p1-ia-paleta-07.PNG)
+
+![Propuesta de paleta 8](img/p1/p1-ia-paleta-08.PNG)
+
+### 1.3. Primitivas y tokens
+
+Se organizaron los colores en variables primitivas y tokens semánticos para separar los valores base de su función dentro de la interfaz.
+
+![Primitives 1](img/p1/p1-primitives1.PNG)
+
+![Primitives 2](img/p1/p1-primitives2.PNG)
+
+![Primitives 3](img/p1/p1-primitives3.PNG)
+
+![Tokens 1](img/p1/p1-tokens1.PNG)
+
+![Tokens 2](img/p1/p1-tokens2.PNG)
+
+![Mapa de alias](img/p1/p1-mapa-alias.PNG)
+
+![Inventario de elementos](img/p1/p1-inventario.png)
+
+### 1.4. Ajustes de accesibilidad y escalabilidad
+
+Se registraron los ajustes realizados a la paleta y las pruebas de cambio y restauración para revisar cómo se comportan los elementos cuando se modifican los valores.
+
+![Paleta accesible 1](img/p1/p1-paleta-accesible-01.PNG)
+
+![Paleta accesible 2](img/p1/p1-paleta-accesible-02.PNG)
+
+![Paleta accesible 3](img/p1/p1-paleta-accesible-03.PNG)
+
+![Paleta accesible 4](img/p1/p1-paleta-accesible-04.PNG)
+
+![Paleta accesible 5](img/p1/p1-paleta-accesible-05.PNG)
+
+![Escalabilidad: cambio 1](img/p1/p1-escalabilidad-cambio1.PNG)
+
+![Escalabilidad: cambio 2](img/p1/p1-escalabilidad-cambio2.PNG)
+
+![Escalabilidad: contraste](img/p1/p1-escalabilidad-contraste.PNG)
+
+![Escalabilidad: restauración 1](img/p1/p1-escalabilidad-restaurado1.PNG)
+
+![Escalabilidad: restauración 2](img/p1/p1-escalabilidad-restaurado2.PNG)
 
 ---
 
-## Pregunta 2 — Tipografía y Button
+## Pregunta 2: Componentes y variantes
 
-Se definió una escala tipográfica y se organizaron los estilos de texto, variables de espaciado y radios.
+Se trabajó el componente Button mediante propiedades y variantes para reutilizarlo en diferentes situaciones de la interfaz. Se revisaron sus estados y la organización de sus propiedades.
 
-Se desarrolló el componente Button mediante un component set con tres tipos y cuatro estados, obteniendo doce variantes. También se incorporó la propiedad booleana `Show icon` para controlar la visibilidad del icono sin aumentar el número de variantes.
+Se decidió manejar la presencia del ícono mediante una propiedad booleana, ya que su aparición u ocultamiento no necesita crear otra variante de tipo y estado.
 
-Se realizó una prueba de comportamiento entre Fixed y Hug contents para comprobar la adaptación del botón a su contenido.
+### Evidencia: Button antes y después
 
-### Evidencias
+![Button antes](img/p2/P2_05_Button_Antes.PNG)
 
-**Button antes**
-
-![Button antes](img/p2/P2_05_Button_Antes.png)
-
-**Button después**
-
-![Button después](img/p2/P2_05_Button_Despues.png)
-
-Las demás evidencias de la pregunta 2 se encuentran en `img/p2/`.
+![Button después](img/p2/P2_05_Button_Despues.PNG)
 
 ---
 
-## Pregunta 3 — Input, Card y pantalla
+## Pregunta 3: Input, Card y pantalla de prueba
 
-Se desarrolló el componente Input con cinco estados: Default, Focus, Filled, Error y Disabled. Sus propiedades permiten modificar la etiqueta, el placeholder, el texto de ayuda y la visibilidad de elementos opcionales.
+Se desarrollaron los componentes Input y Card, y se utilizaron sus instancias en la pantalla **Reservar cita**, diseñada para un tamaño de iPhone de 390 × 844 px.
 
-El componente Card cuenta con dos distribuciones: Vertical y Horizontal. También permite controlar la visibilidad de la imagen y las acciones mediante propiedades booleanas.
+### 3.1. Componente Input
 
-Finalmente, se construyó la pantalla **Reservar cita** para un dispositivo iPhone de 390 × 844 px, utilizando instancias de los componentes del sistema, estilos tipográficos y variables.
+El componente Input contempla cinco estados: Default, Focus, Filled, Error y Disabled. También incluye propiedades para configurar textos y mostrar u ocultar elementos opcionales.
 
-Se realizó una prueba de anidación comparando una tarjeta normal con otra desvinculada. La instancia normal recibió el cambio realizado en el componente Button principal, mientras que la tarjeta desvinculada conservó el radio anterior.
+En el estado Error se muestra un mensaje que explica el problema, de modo que la validación no dependa únicamente del color.
 
-### Evidencias
+![Estados del Input](img/p3/P3_01_Input_Estados.PNG)
 
-**Estados de Input**
+![Propiedades del Input](img/p3/P3_02_Input_Propiedades.PNG)
 
-![Input Estados](img/p3/P3_01_Input_Estados.png)
+### 3.2. Componente Card
 
-**Propiedades de Input**
+Se configuraron dos distribuciones para Card: Vertical y Horizontal. Las propiedades booleanas permiten controlar la visibilidad de elementos opcionales, como la imagen y las acciones.
 
-![Input Propiedades](img/p3/P3_02_Input_Propiedades.png)
+![Layouts y propiedades de Card](img/p3/P3_03_Card%20Layouts%20yPropiedades.PNG)
 
-**Variantes de Card**
+### 3.3. Pantalla Reservar cita
 
-![Card Layouts](img/p3/P3_03_Card_Layouts.png)
+La pantalla integra instancias de Input, Card y Button. Se utilizaron estilos de texto, variables y propiedades de Auto Layout para organizar el contenido y mantener una distribución adaptable.
 
-**Propiedades de Card**
+![Pantalla Reservar cita](img/p3/P3_04_Pantalla.PNG)
 
-![Card Propiedades](img/p3/P3_04_Card_Propiedades.png)
+### 3.4. Tabla de componentes y tokens
 
-**Pantalla Reservar cita**
+La tabla documenta los componentes utilizados en la pantalla y los tokens aplicados.
 
-![Pantalla Reservar cita](img/p3/P3_05_Pantalla.png)
+![Tabla de componentes](img/p3/P3_05_Tabla.PNG)
 
-**Selection colors**
+### 3.5. Selection colors
 
-![Selection Colors](img/p3/P3_06_Selection_Colors.png)
+Se revisaron los colores utilizados en la selección de elementos de la pantalla para comprobar su relación con las variables del sistema.
 
-**Tabla de documentación de la pantalla**
+![Selection colors](img/p3/P3_06_Selection_Colors.PNG)
 
-![Tabla de documentación](img/p3/P3_07_Tabla.png)
+### 3.6. Prueba de anidación y vinculación
 
-**Prueba de anidación**
+Se realizó una prueba para observar cómo se propagan los cambios del componente principal hacia las instancias anidadas. Se comparó una instancia vinculada con otra desvinculada.
 
-![Prueba de anidación](img/p3/P3_08_Anidacion.png)
+En la instancia vinculada, el cambio del componente principal se refleja en el elemento anidado. En la instancia desvinculada, el elemento conserva su configuración independiente.
+
+**Instancia desvinculada**
+
+![Prueba de anidación desvinculada](img/p3/P3_08_Anidacion-12-estadesvinculada.PNG)
+
+**Instancia vinculada**
+
+![Prueba de anidación vinculada](img/p3/P3_08_Anidacion-12-estavinculada.PNG)
 
 ---
 
-## Pregunta 4 — Documentación y tokens
+## Pregunta 4: Documentación, tokens y bitácora de IA
 
-Se documentó el sistema de diseño en las páginas Cover y Componentes de Figma, incluyendo descripciones de uso y descripciones de los componentes principales.
+### 4.1. Documentación del sistema
 
-Se organizó la exportación de las colecciones Primitives, Tokens, Spacing y Radius en el archivo `tokens/tokens.json`, siguiendo la especificación Design Tokens Format Module 2025.10.
+La documentación del sistema se organiza en las páginas `Cover` y `Componentes` de Figma. Incluye la identificación del sistema, la descripción de los componentes y sus indicaciones de uso.
 
-### Especificación DTCG 2025.10
+### 4.2. Especificación Design Tokens Format Module 2025.10
 
-Se consultó la [especificación oficial Design Tokens Format Module 2025.10](https://www.designtokens.org/TR/2025.10/format/).
+La especificación del Design Tokens Community Group define un formato para intercambiar tokens entre herramientas. Estos son los conceptos utilizados en el archivo de tokens:
 
-| Concepto | Cómo lo define la especificación | Ejemplo del proyecto |
+| Concepto | Cómo lo define la especificación | Ejemplo del sistema |
 |---|---|---|
-| Grupo | Objeto que organiza tokens relacionados y permite estructurarlos jerárquicamente. | `Primitives`, `Tokens`, `Spacing`, `Radius`. |
-| `$value` | Propiedad obligatoria que contiene el valor de un token. | Valor hexadecimal estructurado de un color o dimensión. |
-| `$type` | Indica el tipo de dato del token. | `color`, `dimension`. |
-| `$description` | Propiedad opcional que describe el propósito del token. | `"Color principal de la marca."` |
-| Alias | Referencia al valor de otro token mediante una ruta entre llaves. | `{Primitives.color.navy}` |
+| Group | Agrupa tokens relacionados y organiza su estructura jerárquica. No determina por sí solo el tipo o propósito del token. | `Primitives`, `Tokens`, `Spacing` y `Radius`. |
+| `$value` | Propiedad que contiene el valor del token. Un objeto que contiene `$value` se identifica como un token. | El valor hexadecimal de un color o el valor numérico de un espaciado. |
+| `$type` | Indica el tipo de dato del token, como `color` o `dimension`. También puede heredarse de un grupo. | `color` para colores y `dimension` para medidas. |
+| `$description` | Propiedad opcional que contiene una descripción en texto del propósito del token. | Descripción de un color semántico o de un espaciado. |
+| Alias | Referencia al valor de otro token, evitando repetir valores y permitiendo expresar relaciones semánticas. | `color/action/primary` como referencia al color primitivo correspondiente. |
 
-### Archivo de tokens
+**Fuente consultada:** [Design Tokens Format Module 2025.10 — especificación oficial](https://www.designtokens.org/TR/2025.10/format/).
 
-El archivo exportado se encuentra en:
+### 4.3. Archivo JSON
 
-[`tokens/tokens.json`](tokens/tokens.json)
+El archivo de tokens se encuentra en:
 
-Las referencias semánticas conservan la relación con los valores primitivos mediante aliases, evitando duplicar valores.
+`tokens/tokens.json`
 
-### Evidencias
+Debe contener las colecciones exportadas de Figma: `Primitives`, `Tokens`, `Spacing` y `Radius`, utilizando la estructura DTCG. Los tokens semánticos deben conservar sus referencias a los tokens primitivos mediante alias, en lugar de duplicar sus valores.
 
-Las capturas de documentación y exportación de tokens se encuentran en `img/p4/`.
+### 4.4. Jerarquía del sistema
 
----
-
-## Jerarquía del sistema
-
-El sistema se organiza desde los valores primitivos hasta la pantalla final. Los componentes utilizan los tokens semánticos y pueden combinarse para construir la interfaz.
+El flujo muestra cómo los valores primitivos se utilizan para construir tokens semánticos, que luego se aplican a los componentes y finalmente a la pantalla.
 
 ```mermaid
 flowchart LR
-    A["Primitives"] --> B["Tokens semánticos"]
-    B --> C["Componentes"]
-    C --> D["Pantalla Reservar cita"]
-    C --> E["Button"]
-    C --> F["Input"]
-    C --> G["Card"]
+    A[Primitives] --> B[Tokens semánticos]
+    B --> C[Components]
+    C --> D[Reservar cita]
+    C --> E[Button]
+    C --> F[Input]
+    C --> G[Card]
     G --> E
+    E --> D
+    F --> D
+    G --> D
 ```
 
-La relación Card → Button representa el uso de instancias de Button dentro de las acciones de Card.
-
----
-
-## Bitácora de IA
+### 4.5. Bitácora de uso de IA
 
 | # | Pregunta | IA usada | ¿Qué propuso la IA? | Decisión | ¿Por qué? |
 |---|---|---|---|---|---|
-| 1 | P1 | ChatGPT | Revisar combinaciones de color y proponer mejoras de contraste. | Corrigió | Se verificaron las combinaciones mediante WebAIM y las mediciones realizadas. |
-| 2 | P1 | ChatGPT | Organizar los colores en primitivos y tokens semánticos. | Aceptó | Se comprobó en el panel de variables de Figma la separación y relación entre ambos. |
-| 3 | P2 | ChatGPT | Utilizar el icono como una variante adicional del Button. | Rechazó | Se comparó el número de combinaciones: 24 con el icono como variante frente a 12 usando Boolean. |
-| 4 | P2 | ChatGPT | Configurar Fill container y Hug contents según el comportamiento esperado de los elementos. | Aceptó | Se comprobó el comportamiento modificando los tamaños de los frames y revisando Auto Layout en Figma. |
-| 5 | P3 | ChatGPT | Crear estados diferenciados para Input y comunicar el error mediante un mensaje visible. | Aceptó | Se comprobó en Figma que el estado Error mostrara un mensaje y no dependiera únicamente del color. |
-| 6 | P3 | ChatGPT | Usar variantes para los layouts de Card y propiedades Boolean para elementos opcionales. | Aceptó | Se verificó en Figma que las variantes cambiaran la distribución y que las propiedades controlaran la visibilidad. |
+| 1 | P1 | ChatGPT | Revisar las combinaciones de colores y su contraste. | Corrigió | Se contrastaron las combinaciones con las mediciones realizadas en la herramienta de accesibilidad. |
+| 2 | P1 | ChatGPT | Separar los colores base de los tokens semánticos. | Aceptó | Se verificó la organización de las variables en el panel de Figma. |
+| 3 | P2 | ChatGPT | Crear variantes adicionales para controlar la presencia del ícono del Button. | Rechazó | Se comparó la cantidad de combinaciones y se comprobó que una propiedad booleana resolvía esa necesidad sin multiplicar variantes. |
+| 4 | P2 | ChatGPT | Utilizar Fill container y Hug contents según el espacio que necesita cada elemento. | Aceptó | Se verificó el comportamiento del Auto Layout en el panel de Figma. |
+| 5 | P3 | ChatGPT | Diferenciar los estados del Input y mostrar un mensaje visible para el error. | Aceptó | Se comprobó en Figma que el estado Error presenta un mensaje y no depende solamente del color. |
+| 6 | P3 | ChatGPT | Utilizar variantes para las distribuciones de Card y propiedades booleanas para elementos opcionales. | Aceptó | Se revisaron las variantes y propiedades del componente en Figma y se comprobó su comportamiento en las instancias. |
 
----
+### 4.6. Lista de verificación
 
-## Checklist de verificación
-
-- [ ] Organizar los colores primitivos y los tokens semánticos.
-- [ ] Comprobar las combinaciones de contraste mediante WebAIM.
-- [ ] Construir Button con sus tipos, estados y propiedades.
-- [ ] Configurar estilos tipográficos, Spacing, Radius y Elevation.
-- [ ] Construir Input con sus cinco estados y propiedades.
-- [ ] Construir Card con sus dos layouts y propiedades Boolean.
-- [ ] Construir la pantalla Reservar cita utilizando instancias, estilos y variables.
-- [ ] Documentar el sistema y validar `tokens/tokens.json` según DTCG 2025.10.
+- [ ] Documentación de las páginas Cover y Componentes.
+- [ ] Descripciones de uso para los componentes.
+- [ ] Tabla de conceptos de la especificación DTCG 2025.10.
+- [ ] Archivo `tokens/tokens.json` con las cuatro colecciones.
+- [ ] Aliases semánticos conservados en el JSON.
+- [ ] README con capturas, enlaces, tabla de contenidos y diagrama Mermaid.
+- [ ] Bitácora de IA con al menos seis entradas.
+- [ ] Historial de al menos seis commits descriptivos.
 
 ---
 
 ## Conclusión
 
-Durante el desarrollo de DS-SaludTec tomé decisiones sobre la organización de los valores, la estructura de los componentes y su comportamiento para mantener la consistencia del sistema. Separé los colores primitivos de los tokens semánticos porque cumplen funciones distintas: los primitivos representan valores base y los semánticos indican cómo se utilizan dentro de la interfaz.
+Durante el desarrollo de DS-SaludTec se organizaron los fundamentos del sistema de diseño y se construyeron componentes reutilizables para una pantalla de reserva de citas médicas. Una de las decisiones principales fue separar los colores primitivos de los tokens semánticos, porque así los valores base pueden mantenerse organizados y los elementos de la interfaz pueden utilizar nombres relacionados con su función. También se decidió manejar la presencia del ícono del Button mediante una propiedad booleana, mientras que las distribuciones de Card se trabajaron como variantes porque modifican la estructura del componente.
 
-También decidí utilizar una propiedad Boolean para mostrar u ocultar el icono del Button, en lugar de crear más variantes. En cambio, utilicé variantes para Card porque las distribuciones vertical y horizontal modifican la estructura del componente. Al configurar Auto Layout, revisé cuándo convenía utilizar Fixed, Fill container o Hug contents y comprobé su comportamiento directamente en Figma.
+En los componentes se utilizaron propiedades para controlar textos y elementos opcionales, evitando crear variantes innecesarias. Además, se mantuvieron las instancias vinculadas al componente principal para aprovechar los cambios globales. La prueba de anidación permitió comparar este comportamiento con una instancia desvinculada y observar la diferencia.
 
-En Input, trabajé con cinco estados y procuré que el error del DNI se comunicara mediante un mensaje visible, sin depender únicamente del color. Además, realicé una prueba de anidación para comprobar la diferencia entre mantener una instancia vinculada y desvincularla.
-
-La IA fue útil para organizar ideas, proponer estructuras y explicar conceptos, pero no todas sus sugerencias fueron aceptadas. Algunas configuraciones necesitaron correcciones después de comprobar su comportamiento en Figma. Por eso contrasté las recomendaciones con el panel de propiedades, las mediciones de WebAIM y la especificación oficial DTCG. La IA funcionó como apoyo durante el proceso, pero las decisiones finales, las pruebas y la organización del sistema fueron realizadas por mí.
+La IA sirvió como apoyo para revisar propuestas, organizar ideas y resolver dudas sobre las propiedades y el Auto Layout. Sin embargo, sus sugerencias no se aplicaron automáticamente: algunas se corrigieron o rechazaron después de revisar el comportamiento en Figma y contrastar la información con herramientas y documentación. Finalmente, el sistema reúne fundamentos visuales, componentes y una pantalla de prueba que pueden seguir ampliándose sin perder consistencia.
